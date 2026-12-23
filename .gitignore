@@ -1,0 +1,44 @@
+# Local environment configuration and secrets
+.env*
+**/.env*
+.env - Copy - Copy.example
+*.env
+
+# Dependencies and generated application output
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+.vite/
+**/.vite/
+
+# Temporary files and logs
+*.tmp
+*.temp
+*.bak
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+*.swp
+*~
+
+# Encrypted credentials and generated private data
+*.enc
+*.encrypted
+*.credential-bundle
+*.credentials.enc
+*credential*bundle*
+*member*credentials*
+*.private.json
+credential-bundles/
+generated-private-data/
+private-data/
+generated-member-data/
+member-data-exports/
+member-credentials*.json
+demo-member-credentials*.json
+member-export*.csv
+member-export*.json
+borrowing-history-export*.csv
+borrowing-history-export*.json
